@@ -35,6 +35,8 @@ pageTitle.textContent = "Campus Cafe | Menu";
 // Hide and show the welcome note.
 const note = document.querySelector("#note");
 const noteBtn = document.querySelector("#noteBtn");
+// Connects the toggle button to the note for screen readers.
+noteBtn.setAttribute("aria-controls", "note");
 
 // Toggles the note visibility and accessibility state.
 noteBtn.addEventListener("click", () => {
